@@ -21,7 +21,7 @@ import (
 var (
 	linguistClonedEnvVar = "ENRY_TEST_REPO"
 	linguistURL          = "https://github.com/github/linguist.git"
-	commit               = "537297cdae3ab05f8d5dd1c03627a5bd73707b19"
+	commit               = "ebda35ed17a8c60935e25f0a9845507b1417e479"
 	samplesDir           = "samples"
 	languagesFile        = filepath.Join("lib", "linguist", "languages.yml")
 
